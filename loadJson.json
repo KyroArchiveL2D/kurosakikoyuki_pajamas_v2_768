@@ -1,0 +1,148 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0310_home.skel",
+    "atlas": "CH0310_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 677,
+    "y": 817,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 680,
+    "textY": 531,
+    "textSize": 20,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos": [
+    {
+      "BoneName": "Chest_Root",
+      "Width": 1500,
+      "Height": 800,
+      "Animations": [
+        "Talk_01_M",
+        "Talk_02_M",
+        "Talk_03_M",
+        "Talk_04_M",
+        "Talk_05_M"
+      ],
+      "AnimationIndex": 10,
+      "TextIndex": 0,
+      "ClickType": "click",
+      "EmptyAnimation": true
+    },
+    {
+      "BoneName": "halo",
+      "Width": 800,
+      "Height": 500,
+      "Animations": [
+        "Pat_01_M"
+      ],
+      "AnimationIndex": 20,
+      "TextIndex": 0,
+      "ClickType": "pointerdown",
+      "EmptyAnimation": false
+    },
+    {
+      "BoneName": "BG",
+      "Width": 800,
+      "Height": 500,
+      "Animations": [
+        "HandFollow_01_M"
+      ],
+      "AnimationIndex": 20,
+      "TextIndex": 0,
+      "ClickType": "pointerdown",
+      "EmptyAnimation": false
+    }
+  ],
+  "AnimationsTexts": {
+    "中文": {
+      "CH0310_MemorialLobby_1_1": "啊！？为什么现在用那个招式啊！！",
+      "CH0310_MemorialLobby_1_2": "我不是说过要在我之后再用的吗！",
+      "CH0310_MemorialLobby_2_1": "你是想把完美的作战打乱吗！？",
+      "CH0310_MemorialLobby_2_2": "我可是为了老师一大早起床，还特地帮您占了位置啊！！",
+      "CH0310_MemorialLobby_3_1": "……诶？这和那是两回事？",
+      "CH0310_MemorialLobby_3_2": "要这么说的话，老师投的硬币更多……？",
+      "CH0310_MemorialLobby_4_1": "嗯……那倒也是，不过……。",
+      "CH0310_MemorialLobby_4_2": "唔……那就休战吧！暂时休战！",
+      "CH0310_MemorialLobby_5_1": "说得也是！下次我一定会做得更好的！",
+      "CH0310_MemorialLobby_5_2": "……嘿嘿！",
+      "CH0310_MemorialLobby_5_3": "……嘿嘿！"
+    },
+    "日本語": {
+      "CH0310_MemorialLobby_1_1": "あぁっ！？なんで今その技出すんですか！！",
+      "CH0310_MemorialLobby_1_2": "私の後でやってくださいっていったのに！",
+      "CH0310_MemorialLobby_2_1": "完璧な作戦を崩すつもりですか！？",
+      "CH0310_MemorialLobby_2_2": "先生のために朝早く起きて場所まで取ったのに！！",
+      "CH0310_MemorialLobby_3_1": "……え？それとこれとは別の話？",
+      "CH0310_MemorialLobby_3_2": "それを言うなら先生の方がコインを多く出してる……？",
+      "CH0310_MemorialLobby_4_1": "うーん……それはそう、ですけど……。",
+      "CH0310_MemorialLobby_4_2": "むぅ……休戦にしましょう！一時休戦！",
+      "CH0310_MemorialLobby_5_1": "そうですね！次は絶対うまくやってみせます！",
+      "CH0310_MemorialLobby_5_2": "……にはは！",
+      "CH0310_MemorialLobby_5_3": "……にはは！"
+    },
+    "English": {
+      "CH0310_MemorialLobby_1_1": "Ah!? Why did you use that move now!!",
+      "CH0310_MemorialLobby_1_2": "I told you to do it after me!",
+      "CH0310_MemorialLobby_2_1": "Are you trying to ruin the perfect plan!?",
+      "CH0310_MemorialLobby_2_2": "I even woke up early and saved a spot for you, Sensei!!",
+      "CH0310_MemorialLobby_3_1": "...Huh? That's a different matter?",
+      "CH0310_MemorialLobby_3_2": "If you say that, Sensei is the one who put in more coins...?",
+      "CH0310_MemorialLobby_4_1": "Hmm... Well, that's true, but...",
+      "CH0310_MemorialLobby_4_2": "Mmm... Let's call a truce! A temporary truce!",
+      "CH0310_MemorialLobby_5_1": "Right! I'll definitely do better next time!",
+      "CH0310_MemorialLobby_5_2": "...Nihaha!",
+      "CH0310_MemorialLobby_5_3": "...Nihaha!"
+    },
+    "Tiếng Việt": {
+      "CH0310_MemorialLobby_1_1": "Hả!? Sao thầy lại dùng chiêu đó ngay lúc này chứ!!",
+      "CH0310_MemorialLobby_1_2": "Em đã nói là hãy dùng sau em mà!",
+      "CH0310_MemorialLobby_2_1": "Thầy định phá hỏng kế hoạch hoàn hảo à!?",
+      "CH0310_MemorialLobby_2_2": "Em còn dậy sớm để giữ chỗ cho thầy nữa đó!!",
+      "CH0310_MemorialLobby_3_1": "...Hả? Chuyện đó với chuyện này khác nhau à?",
+      "CH0310_MemorialLobby_3_2": "Nếu nói vậy thì chính thầy mới là người bỏ nhiều xu hơn...?",
+      "CH0310_MemorialLobby_4_1": "Ừm... cũng đúng, nhưng mà...",
+      "CH0310_MemorialLobby_4_2": "Ưm... vậy đình chiến nhé! Đình chiến tạm thời!",
+      "CH0310_MemorialLobby_5_1": "Đúng vậy! Lần sau em nhất định sẽ làm tốt hơn!",
+      "CH0310_MemorialLobby_5_2": "...Nihaha!",
+      "CH0310_MemorialLobby_5_3": "...Nihaha!"
+    },
+    "Русский": {
+      "CH0310_MemorialLobby_1_1": "А!? Почему вы использовали этот приём именно сейчас!!",
+      "CH0310_MemorialLobby_1_2": "Я же говорила сделать это после меня!",
+      "CH0310_MemorialLobby_2_1": "Вы что, хотите разрушить идеальный план!?",
+      "CH0310_MemorialLobby_2_2": "Я ведь даже рано встала и заняла место для вас, сэнсэй!!",
+      "CH0310_MemorialLobby_3_1": "...А? Это совсем другое дело?",
+      "CH0310_MemorialLobby_3_2": "Если так говорить, то именно вы бросили больше монет, сэнсэй...?",
+      "CH0310_MemorialLobby_4_1": "Хмм... Ну да, это так, но...",
+      "CH0310_MemorialLobby_4_2": "Мм... Давайте объявим перемирие! Временное перемирие!",
+      "CH0310_MemorialLobby_5_1": "Точно! В следующий раз у меня обязательно получится!",
+      "CH0310_MemorialLobby_5_2": "...Нихаха!",
+      "CH0310_MemorialLobby_5_3": "...Нихаха!"
+    },
+    "Bahasa Indonesia": {
+      "CH0310_MemorialLobby_1_1": "Haa!? Kok kamu pake jurus itu sekarang sih!!",
+      "CH0310_MemorialLobby_1_2": "Kan aku udah bilang, pakenya nanti aja abis giliranku!",
+      "CH0310_MemorialLobby_2_1": "Kamu mau ngancurin rencana kita yang udah perfect ini!?",
+      "CH0310_MemorialLobby_2_2": "Padahal aku rela bangun pagi-pagi banget buat nge-tag tempat ini demi Sensei lho!!",
+      "CH0310_MemorialLobby_3_1": "...Eh? Kalo itu mah beda cerita ya?",
+      "CH0310_MemorialLobby_3_2": "Kalo ngebahas itu, bukannya Sensei ya yang masukin koin lebih banyak...?",
+      "CH0310_MemorialLobby_4_1": "Hmm... Emang bener sih, tapi kan...",
+      "CH0310_MemorialLobby_4_2": "Muu... Gencatan senjata aja deh! Time out bentar!",
+      "CH0310_MemorialLobby_5_1": "Bener juga ya! Next time aku pasti bakal main lebih jago lagi!",
+      "CH0310_MemorialLobby_5_2": "...Nihaha!",
+      "CH0310_MemorialLobby_5_3": "...Nihaha!"
+    }
+  }
+}
